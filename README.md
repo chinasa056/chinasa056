@@ -187,7 +187,7 @@ Collaborative backend project focused on farmer onboarding, agricultural operati
 
 ---
 
-## 📫 Connect
+## 📫 Connect with me
 
 📧 Email: [chinasaacha05@gmail.com](mailto:chinasaacha05@gmail.com)  
 💼 LinkedIn: [linkedin.com/in/chinasa-acha](https://linkedin.com/in/chinasa-acha)  
